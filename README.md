@@ -4,6 +4,8 @@ Estimate Amazon KDP sales from Best Sellers Rank, calculate royalties, and resea
 
 **[Install Free on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ndpldgjccnkoggeckmofnaeccabfnenc)** &nbsp;&nbsp;·&nbsp;&nbsp; **[Unlock Pro Lifetime on Payhip ($24 one-time)](https://payhip.com/b/zjgl7)**
 
+One-time lifetime purchase. Works across Chrome, Edge, and Firefox. Pure offline activation. For personal use across your own browsers.
+
 [Screenshots](#screenshots) · [Free vs. Pro](#free-vs-pro-one-time-lifetime) · [How It Works](#how-it-works-3-steps) · [Privacy](#100-local-privacy-architecture) · [FAQ](#faq)
 
 ## Screenshots
